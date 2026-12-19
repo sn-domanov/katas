@@ -1,0 +1,16 @@
+[
+  {
+    "label": "Pytest: Run All",
+    "command": "uv",
+    "args": ["run", "--directory", "python_katas", "pytest", "-v"],
+    "save": "all",
+    "reveal": "always"
+  },
+  {
+    "label": "Pytest: Run Current File",
+    "command": "uv",
+    "args": ["run", "--directory", "python_katas", "pytest", "$ZED_FILE", "-v"],
+    "save": "all",
+    "reveal": "always"
+  }
+]

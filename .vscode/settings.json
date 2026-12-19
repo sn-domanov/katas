@@ -1,0 +1,6 @@
+{
+  "python.testing.cwd": "${workspaceFolder}/python_katas",
+  "python.testing.pytestArgs": ["."],
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestEnabled": true
+}
